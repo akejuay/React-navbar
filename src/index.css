@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    height: 100vh;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.8rem 2rem;
+    background-color: white;
+    border-radius: 2rem;
+    margin: 1rem 1rem;
+
+    ul {
+        display: flex;
+        gap: 4rem;
+        list-style: none;
+
+        li {
+            a {
+                text-decoration: none;
+                color: black;
+                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+                font-size: 0.9rem;
+            }
+
+            a:hover {
+                color: gray;
+                text-decoration: underline;
+            }
+        }
+    }
+}
+
+
+nav ul li a.active {
+    color: orange;
+    text-decoration: underline;
+}
+
+button {
+    border: none;
+    background-color: blue;
+    padding: 0.5rem 2rem;
+    border-radius: 2rem;
+
+    a {
+        color: white;
+        text-decoration: none;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-size: 0.9rem;
+    }
+}
+
+button:hover {
+    background-color: rgba(0, 0, 255, 0.541);
+
+    a {
+        color: black;
+    }
+}
+
+.logo {
+    color: black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.home {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+    h1 {
+        font-size: 4rem;
+    }
+}
+
+.card {
+    margin: 2rem 1rem;
+
+    div {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 3rem;
+
+        img {
+            height: 25rem;
+            width: 25rem;
+            border-radius: 3rem;
+        }
+    }
+}
